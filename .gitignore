@@ -1,0 +1,15 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python (if you add later)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Logs / data
+*.log
+data/
